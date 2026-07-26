@@ -12,7 +12,7 @@ header {
     height: 50vh;
     justify-content: space-evenly;
     background-color: #1f2937;
-    
+    padding-inline: 15vw;
 }
 header > div {
    
@@ -61,13 +61,12 @@ header button{
     background-color: rgb(91, 91, 255);
     color: white;
 }
-.header-links {
 
-}
 header a {
     text-decoration: none;
     color: #f0f0f0;
     margin: 0px 20px;
+    font-size: 20px;
 }
 
 .gallery{
@@ -77,6 +76,7 @@ header a {
     display: flex;
     flex-direction: column;
     justify-content: space-around;
+    padding-inline: 20vw;
 }
 
 .gallery > article{
